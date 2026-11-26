@@ -1,0 +1,10 @@
+{
+    // Send selection to interactive window (Shift+Enter)
+    "jupyter.interactiveWindow.textEditor.executeSelection": true,
+    
+    // Auto-reload modules when changes are detected
+    "jupyter.runStartupCommands": [
+        "%load_ext autoreload",
+        "%autoreload 2"
+    ]
+}
