@@ -1,2 +1,2 @@
-# process-model
-Tools to work with business processes and event logs. 
+# business-value
+Tools to help deliver measureable business value from event logs, data science (machine learning). 
